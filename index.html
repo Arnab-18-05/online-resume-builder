@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Resume Builder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Online Resume Builder</h1>
+    <form id="resume-form">
+      <!-- Profile Picture Upload -->
+      <section>
+        <h2>Upload Profile Picture</h2>
+        <input type="file" id="profile-pic" accept="image/*">
+      </section>
+
+      <!-- Contact Info -->
+      <section>
+        <h2>Contact Information</h2>
+        <input type="text" placeholder="Full Name" id="name" required>
+        <input type="tel" placeholder="Phone Number" id="phone" required>
+        <input type="email" placeholder="Email Address" id="email" required>
+        <input type="text" placeholder="LinkedIn Profile" id="linkedin">
+        <input type="text" placeholder="City, Country" id="location">
+      </section>
+
+      <!-- Personal Summary -->
+      <section>
+        <h2>Profile Summary</h2>
+        <textarea id="summary" rows="4"></textarea>
+      </section>
+
+      <!-- Key & Technical Skills -->
+      <section>
+        <h2>Key Skills</h2>
+        <input type="text" id="skills" placeholder="E.g., Communication, Leadership">
+        <h2>Technical Skills</h2>
+        <input type="text" id="tech-skills" placeholder="E.g., HTML, CSS, JavaScript">
+      </section>
+
+      <!-- Education -->
+      <section>
+        <h2>Education</h2>
+        <input type="text" id="degree" placeholder="Degree / Qualification">
+        <input type="text" id="institution" placeholder="Institution Name">
+        <input type="text" id="dates" placeholder="Dates Attended">
+      </section>
+
+      <!-- Certifications & Projects -->
+      <section>
+        <h2>Certifications & Courses</h2>
+        <input type="text" id="certifications" placeholder="E.g., Google UX Design Certificate">
+        <h2>Projects or Publications</h2>
+        <input type="text" id="projects" placeholder="Project Name / Link">
+      </section>
+
+      <!-- Languages -->
+      <section>
+        <h2>Languages</h2>
+        <input type="text" id="languages" placeholder="E.g., English – Native">
+      </section>
+
+      <!-- Hobbies -->
+      <section>
+        <h2>Hobbies</h2>
+        <input type="text" id="hobbies" placeholder="E.g., Reading, Hiking, Photography">
+      </section>
+
+      <!-- Declaration -->
+      <section>
+        <h2>Declaration</h2>
+        <textarea id="declaration" rows="3" placeholder="I hereby declare that the above information is true..."></textarea>
+      </section>
+
+      <button type="button" onclick="generateResume()">Generate Resume</button>
+    </form>
+
+    <div id="resume">
+      <!-- Profile Picture Preview -->
+      <img id="preview-pic" src="" alt="Profile Picture" style="max-width: 150px; display: none; border-radius: 10px;">
+
+      <h2>Resume</h2>
+      <div id="output"></div>
+      <button onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

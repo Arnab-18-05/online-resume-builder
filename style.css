@@ -1,0 +1,135 @@
+/* Reset & Base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #EDE7F6, #E3F2FD);
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  color: #4A90E2;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #4A90E2;
+  margin-top: 25px;
+  border-bottom: 2px solid #B39DDB;
+  padding-bottom: 5px;
+}
+
+h3 {
+  color: #333;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+/* Inputs & Textareas */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #f9f9f9;
+  transition: border 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #4A90E2;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  background-color: #4A90E2;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #357ABD;
+}
+
+/* Resume Preview Section */
+#resume-preview {
+  margin-top: 40px;
+  padding: 20px;
+  border-top: 3px solid #B39DDB;
+  background-color: #fafafa;
+  border-radius: 10px;
+}
+
+#output {
+  margin-top: 20px;
+}
+
+/* Profile Picture */
+#preview-pic {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: 3px solid #B39DDB;
+  max-width: 150px;
+  display: block;
+}
+
+/* Date Display */
+#current-date {
+  margin-top: 30px;
+  font-weight: bold;
+  color: #555;
+}
+
+/* Print Styling */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #resume, #resume * {
+    visibility: visible;
+  }
+
+  #resume {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background-color: white;
+    padding: 40px;
+  }
+
+  #preview-pic {
+    display: block;
+  }
+
+  button {
+    display: none;
+  }
+}
